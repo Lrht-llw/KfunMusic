@@ -73,7 +73,7 @@
     "pinia-plugin-persistedstate": "^4.7.1",
     "plyr": "^3.8.4",
     "sortablejs": "^1.15.7",
-    "ws": "^8.20.1"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@electron-toolkit/preload": "^3.0.1",
@@ -108,7 +108,7 @@
     "prettier": "^3.8.1",
     "rimraf": "^6.1.2",
     "sass": "^1.97.3",
-    "terser": "^5.46.0",
+    "terser": "^5.51.3",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "unplugin-auto-import": "^20.3.0",
